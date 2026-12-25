@@ -38,15 +38,26 @@ diverged, it has become necessary to separate the projects into specific wrapper
           />
 </p>
 
+## Installation
+
+```bash
+npm install @mapvina-com/mapvina-react-native
+```
+
+> [!NOTE]
+> The npm scope is `@mapvina-com` (with a dash), not `@mapvina`.
+
 ## Documentation
 
-https://mapvina.io/github/mapvina-react-native/
+- [React Native integration guide](https://github.com/mapvina/mapvina-document-reactnative) (Vietnamese) — verified setup, evidence and limitations
+- [MapVina API services documentation](https://docs.mapvina.com)
 
 ## Contributing & Development
 
 Read the [CONTRIBUTING](/CONTRIBUTING.md) guide in order to get familiar with how we do things around here and
 set up your local development environment.
 
-## Community
+## Getting Help
 
-Join the [`#mapvina-react-native`](https://osmus.slack.com/archives/C065DB4T2UB) or [`#mapvina`](https://osmus.slack.com/archives/C01G3D28DAB) [on the Open Street Map Slack](https://slack.openstreetmap.us/).
+- **Have a bug to report?** [Open an issue](https://github.com/mapvina/mapvina-react-native/issues). If possible, include the library version, a full log, and a project that shows the issue.
+- **Have a feature request?** [Open an issue](https://github.com/mapvina/mapvina-react-native/issues/new). Tell us what the feature should do and why you want the feature.
